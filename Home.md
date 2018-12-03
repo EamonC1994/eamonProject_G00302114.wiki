@@ -18,7 +18,7 @@ For my project I have created a Company Management System where the user can tra
 
 ***
 
-### How To
+### How To Guide:
 
 Create Folder Locally On Machine
 
