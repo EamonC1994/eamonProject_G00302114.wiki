@@ -27,12 +27,13 @@ git clone
 
 Install Above Packages
 
-ng serve --open
+ng serve
 
 Open Second Command Line Interface
 
 node server.js
 
+Open Browser on localhost:4200/
 
 
 
