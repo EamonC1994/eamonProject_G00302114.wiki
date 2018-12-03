@@ -36,6 +36,12 @@ node server.js
 
 Open Browser on localhost:4200/
 
+Other Relevant Links
+
+localhost:8081/api/employee 
+
+localhost:8081/api/employee
+
 ***
 
 
