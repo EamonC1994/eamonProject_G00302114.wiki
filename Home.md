@@ -20,7 +20,7 @@ For my project I have created a Company Management System where the user can tra
 
 ### How To
 
-Create Folder
+Create Folder Locally On Machine
 
 Open up Command Line Interface
 
