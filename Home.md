@@ -1,2 +1,2 @@
-# ### MEAN Stack 4th Year Project
+# MEAN Stack 4th Year Project
 ## Company Management System
