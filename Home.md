@@ -36,5 +36,13 @@ node server.js
 
 Open Browser on localhost:4200/
 
+***
 
 
+
+
+
+***
+**References are as followed:**
+
+_Modal Tutorial and GMIT Moodle Code_
