@@ -40,7 +40,7 @@ Other Relevant Links
 
 localhost:8081/api/employee 
 
-localhost:8081/api/employee
+localhost:8081/api/customer
 
 ***
 
